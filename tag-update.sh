@@ -1,4 +1,4 @@
-
+```bash
 #!/bin/bash
 
 set -e
@@ -22,13 +22,15 @@ echo "Fetching latest changes from GitHub..."
 
 git fetch origin
 
-# Checkout Main Branch
+# Discard Local Changes
+echo "Discarding local changes..."
+
+git reset --hard
+
+# Switch to Latest Main Branch
 echo "Switching to main branch..."
 
 git checkout -B main origin/main
-
-# Pull Latest Changes
-git pull --rebase origin main
 
 # Update Docker Image
 echo "Updating Docker image..."
@@ -55,3 +57,4 @@ echo "Pushing changes to GitHub using SSH..."
 git push origin HEAD:main
 
 echo "Kubernetes deployment image updated successfully!"
+```

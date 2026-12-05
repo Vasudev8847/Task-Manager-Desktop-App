@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 set -e
@@ -5,7 +6,7 @@ set -e
 echo "Starting Kubernetes Deployment Update..."
 
 # Docker Image Details
-IMAGE_NAME="dollyjangid/task-manager"
+IMAGE_NAME="vasudevsharma123/task-manager"
 IMAGE_TAG="v${BUILD_NUMBER}"
 
 # Kubernetes Deployment File
@@ -13,7 +14,7 @@ DEPLOYMENT_FILE="kubernetes/04-java-deployment.yaml"
 
 # Configure SSH Remote URL
 echo "Configuring GitHub SSH URL..."
-git remote set-url origin git@github.com:devrakaops/Task-Manager-Desktop-App.git
+git remote set-url origin git@github.com:Vasudev8847/Task-Manager-Desktop-App.git
 
 # Fetch Latest Changes
 echo "Fetching latest changes from GitHub..."
